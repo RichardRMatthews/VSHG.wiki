@@ -2,7 +2,7 @@ Welcome to the VSHG wiki!
 
 How to use :
 -------------
-
+* Always be connected to the Iternet .
 * Please dont encrypt a file with a " " in the name .
 * Please dont encrypt a file with a ":" in the name . 
 * Please dont encrypt a file with a ".original" or ".vshg" in the name .
